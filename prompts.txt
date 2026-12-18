@@ -1,0 +1,11 @@
+1. Brand Identity Prompt:
+"Act as a restaurant branding specialist. Create a modern Pakistani restaurant brand identity in Karachi with a brand name, 4-word tagline, and warm brand voice."
+
+2. Section Headings & Body Prompt:
+"Write website copy for 'Saffron & Smoke', a modern Pakistani restaurant in Clifton, Karachi. Include a hero headline, an 'Our Philosophy' story, and an 'Experience' section."
+
+3. Menu Descriptions Prompt:
+"Generate 11 Pakistani menu items for Saffron & Smoke across 5 categories (To begin, From the grill, On the side, Something sweet, Drinks) with tags, short descriptions, and prices in PKR."
+
+4. Contact Details Prompt:
+"Create realistic contact details, address in Clifton Karachi, opening hours, and a welcome note for a 'Get in touch' form."

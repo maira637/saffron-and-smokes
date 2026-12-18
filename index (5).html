@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Saffron & Smoke — modern Pakistani comfort food, grilled slowly and served generously.">
+  <title>Saffron & Smoke | A Taste Worth Gathering For</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Internal CSS: page-specific announcement strip styling */
+    .announcement { background: #26382e; color: #f8f3e9; text-align: center; padding: 9px 16px; font-size: .78rem; letter-spacing: .12em; }
+  </style>
+</head>
+<body>
+  <div class="announcement">GOOD FOOD. GOOD COMPANY. ALWAYS. &nbsp; • &nbsp; KARACHI, PAKISTAN</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Saffron and Smoke home">
+      <span class="brand-mark">S<span>&</span>S</span>
+      <span class="brand-name">SAFFRON <i>&</i> SMOKE<small>THE MODERN DESI TABLE</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="navigation" id="navigation">
+      <a href="#story">Our story</a>
+      <a href="#menu">The menu</a>
+      <a href="#experience">The experience</a>
+      <a class="nav-cta" href="#contact">Book a table <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image" role="img" aria-label="A beautifully arranged table of grilled food"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">A LITTLE SPICE. A LOT OF SOUL.</p>
+        <h1>Flavours that<br><em>bring us together.</em></h1>
+        <p class="hero-copy">A fresh take on the food we grew up loving — made with honest ingredients, bold spices and a little fire.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#menu">Explore the menu <span>→</span></a>
+          <a class="text-link light-link" href="#story">Discover our story</a>
+        </div>
+      </div>
+      <div class="hero-note"><span>01 / 03</span><span>MADE SLOW. SERVED WARM.</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="story">
+      <div class="intro-label"><span class="line"></span><span>OUR PHILOSOPHY</span></div>
+      <div class="intro-copy">
+        <p class="eyebrow">NOT JUST A MEAL — A MOMENT.</p>
+        <h2>Rooted in tradition.<br><em>Made for today.</em></h2>
+        <p>At Saffron & Smoke, familiar Pakistani flavours meet a modern kitchen. Think slow-cooked favourites, smoky grills, fresh herbs and plates made for sharing. Pull up a chair — there's always room for one more.</p>
+        <a class="underlined-link" href="#experience">A seat at our table <span>↗</span></a>
+      </div>
+      <div class="intro-photo">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=85" alt="Freshly grilled food served on a platter">
+        <span class="photo-caption">FRESH FROM OUR KITCHEN</span>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">SOMETHING FOR EVERY CRAVING</p><h2>Made to be <em>shared.</em></h2></div>
+          <p>From the first bite to the last sip, every dish has a story. Find your new favourite.</p>
+        </div>
+        <div class="menu-controls" role="group" aria-label="Filter menu categories">
+          <button class="filter-btn active" data-filter="all">All plates</button>
+          <button class="filter-btn" data-filter="starters">To begin</button>
+          <button class="filter-btn" data-filter="mains">From the grill</button>
+          <button class="filter-btn" data-filter="sides">On the side</button>
+          <button class="filter-btn" data-filter="desserts">Something sweet</button>
+          <button class="filter-btn" data-filter="drinks">Drinks</button>
+        </div>
+        <div class="menu-grid" id="menuGrid">
+          <article class="menu-card" data-category="starters">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=85" alt="Crispy samosas with chutney"><span class="dish-tag">HOUSE FAVOURITE</span></div>
+            <div class="dish-info"><div><h3>Masala Samosa Chaat</h3><p>Golden samosas, chickpeas, cool yoghurt, tamarind and mint chutney.</p></div><strong>Rs. 650</strong></div>
+          </article>
+          <article class="menu-card" data-category="starters">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=800&q=85" alt="Indian-style kebab appetizer"><span class="dish-tag">SPICY & CRISPY</span></div>
+            <div class="dish-info"><div><h3>Chapli Kebab Bites</h3><p>Pan-seared beef patties with pomegranate, herbs and green chutney.</p></div><strong>Rs. 890</strong></div>
+          </article>
+          <article class="menu-card" data-category="mains">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=85" alt="Rich chicken curry in a bowl"><span class="dish-tag">SIGNATURE</span></div>
+            <div class="dish-info"><div><h3>Old Town Butter Chicken</h3><p>Chargrilled chicken in a velvety tomato, butter and fenugreek sauce.</p></div><strong>Rs. 1,450</strong></div>
+          </article>
+          <article class="menu-card" data-category="mains">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=85" alt="Aromatic biryani rice dish"><span class="dish-tag">SLOW COOKED</span></div>
+            <div class="dish-info"><div><h3>Smoky Dum Biryani</h3><p>Fragrant basmati, tender chicken, whole spices and crisp fried onions.</p></div><strong>Rs. 1,250</strong></div>
+          </article>
+          <article class="menu-card" data-category="mains">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=85" alt="Grilled meat platter"><span class="dish-tag">FROM THE COALS</span></div>
+            <div class="dish-info"><div><h3>Mixed Grill Platter</h3><p>Seekh kebab, malai boti and chicken tikka with naan and chutneys.</p></div><strong>Rs. 2,450</strong></div>
+          </article>
+          <article class="menu-card" data-category="sides">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=800&q=85" alt="Fresh naan bread"><span class="dish-tag">FRESHLY BAKED</span></div>
+            <div class="dish-info"><div><h3>Garlic Butter Naan</h3><p>Soft tandoor-baked naan brushed with garlic, coriander and butter.</p></div><strong>Rs. 250</strong></div>
+          </article>
+          <article class="menu-card" data-category="sides">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85" alt="Fresh salad bowl"><span class="dish-tag">FRESH & COOL</span></div>
+            <div class="dish-info"><div><h3>Kachumber Salad</h3><p>Chopped cucumber, tomato, onion, lemon and a pinch of chaat masala.</p></div><strong>Rs. 350</strong></div>
+          </article>
+          <article class="menu-card" data-category="desserts">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=85" alt="Chocolate dessert cake"><span class="dish-tag">A SWEET FINISH</span></div>
+            <div class="dish-info"><div><h3>Warm Chocolate Cake</h3><p>Rich chocolate sponge with a soft centre and vanilla cream.</p></div><strong>Rs. 750</strong></div>
+          </article>
+          <article class="menu-card" data-category="desserts">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=85" alt="Ice cream dessert"><span class="dish-tag">COOL & CREAMY</span></div>
+            <div class="dish-info"><div><h3>Kulfi Falooda</h3><p>Traditional creamy kulfi, rose syrup, vermicelli and basil seeds.</p></div><strong>Rs. 580</strong></div>
+          </article>
+          <article class="menu-card" data-category="drinks">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1513558161293-cidadee4e8f6?auto=format&fit=crop&w=800&q=85" alt="Refreshing citrus drink"><span class="dish-tag">HOUSE COOLER</span></div>
+            <div class="dish-info"><div><h3>Mint & Lime Cooler</h3><p>Fresh mint, squeezed lime, a touch of sweetness and sparkling soda.</p></div><strong>Rs. 420</strong></div>
+          </article>
+          <article class="menu-card" data-category="drinks">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=800&q=85" alt="Creamy mango drink"><span class="dish-tag">SEASONAL LOVE</span></div>
+            <div class="dish-info"><div><h3>Mango Lassi</h3><p>Thick yoghurt blended with sweet mango and a hint of cardamom.</p></div><strong>Rs. 490</strong></div>
+          </article>
+        </div>
+        <p class="menu-note">All prices are in PKR. Menu and prices are sample content created for this student project.</p>
+      </div>
+    </section>
+
+    <section class="experience-section" id="experience">
+      <div class="experience-image"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=85" alt="Warmly lit restaurant dining table"></div>
+      <div class="experience-copy">
+        <p class="eyebrow light">COME AS YOU ARE</p>
+        <h2>Good food tastes<br>better <em>together.</em></h2>
+        <p>Catch up over chai, celebrate the little wins or make a whole evening of it. Our table is ready when you are.</p>
+        <a class="button button-gold" href="#contact">Plan your visit <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <div class="contact-intro">
+        <p class="eyebrow">WE'D LOVE TO SEE YOU</p>
+        <h2>Let's make<br><em>it a date.</em></h2>
+        <p>Have a question or want to plan a visit? Send us a note and our team will be happy to help.</p>
+        <div class="contact-details"><p><span>FIND US</span> Clifton, Karachi, Pakistan</p><p><span>CALL US</span> +92 300 123 4567</p><p><span>OPEN DAILY</span> 1:00 PM – 11:30 PM</p></div>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <h3>Get in touch</h3>
+        <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="e.g. Ayesha Khan" required minlength="2">
+        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="message">Your message</label><textarea id="message" name="message" rows="4" placeholder="Tell us what's on your mind..." required minlength="10"></textarea>
+        <button class="button button-dark" type="submit">Send your message <span>→</span></button>
+        <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">SAFFRON <i>&</i> SMOKE</a>
+    <p>Made with warmth in Karachi. © <span id="year"></span> Saffron & Smoke.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
